@@ -49,4 +49,5 @@ if (outputDir) {
 
 console.log(`ok: ${posts.length} post(s) from @${account}`);
 for (const id of seen) console.log(`  status ${id}`);
+// The deadline line doubles as a log marker for the entry window.
 console.log("window: posted before the 21 Dec 2026 03:00 WIB deadline");
